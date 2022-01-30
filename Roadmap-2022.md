@@ -15,13 +15,18 @@ Now Decentralized exchanges are popping up every where as another path way to tr
 * The License of the Exchange can be bought using $ALTC
 
 2. Decentralized Mobile App powered by ALTEChain
-* This App purpose is to server masternode hosting on the go.
+* This App purpose is to serve masternode hosting on the go.
+* As mobile wallet especially for ALTC and its affiliates and partners. Because not every coin can get on popular mobile app wallet
 * Payment accepted only $ALTC
 
 **The development in 1st Semester will be heavily focused on Blacklabel Exchange and then we will move forward with the mobile App in the 2nd Semester**
 
-# These are some targets to achieve in the 1st Semester of 2022
+# These are the targets to achieve in 2022
 1. Redesign main website to showcase the Blacklabel Exchange
 2. BLDex UI improvements.
-3. Targeting minimal 3 of partners exchange go live
-4. Dividend sharing in form of the traded coins accros BLdex platform to ALTC Masternode owner
+3. Release of ALTC Exchange with only 1 base pair, ALTC to facilitate the buyback.
+4. Targeting minimal 3 of partners exchange go live
+5. Unique buyback method. Using our own Exchange, ALTC pair offers exchange to every coins listed on all ALTEChain Dex to absorb ALTC. The coins used for buyback is gathered from trading fees across all ALTEChain Dex after profit sharing with partners.
+6. 25% of ALTC acquired from the buyback will be burned and the rest is accumulated for marketing purpose such as Airdrops, Giveaways, Bounty programs, rewarding active community helpers etc.
+7. We hope to start the development of the mobile app in the 2nd semester 2022. This is a second priority and can not promise to deliver this App in this year since all development will be focused on Blacklabel Exchange.
+8. Expand community in many languages. We'll need ambassador picked from ALTC community and a ALTC masternode owner. The ambassador will be rewarded in ALTC according to their performance in increasing awareness of ALTC project to their targeted audience.
